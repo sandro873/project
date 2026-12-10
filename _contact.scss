@@ -74,10 +74,15 @@ iframe{
     display: flex;
     flex-direction: column;
     width: 100%;
-   jusify-content: space-evenly;
+   
     min-height: 35rem;
 align-items: center;
 gap: 10px;
+            .mitana{
+        width: 100%;
+        height: 22rem;
+ 
+    }
     b{
         font-size: 2rem;
         color: red;
@@ -100,11 +105,7 @@ gap: 10px;
         background-color: rgb(168, 10, 10);
 cursor: pointer;
     }
-    .mitana{
-        width: 100%;
-        height: 22rem;
- 
-    }
+
 }
 
 }
